@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Expense Tracker</title>
+<style>
+body{font-family:Arial;background:#ffe6f0;margin:0;padding:20px;text-align:center}
+.box{background:white;max-width:450px;margin:auto;padding:20px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+h1{color:#d63384}
+.balance{font-size:28px;font-weight:bold}
+.row{display:flex;justify-content:space-between;margin:15px 0}
+.income{color:green}.expense{color:red}
+input,select{width:90%;padding:10px;margin:5px;border:1px solid #ddd;border-radius:8px}
+button{padding:10px 20px;background:#d63384;color:white;border:none;border-radius:8px;cursor:pointer}
+ul{list-style:none;padding:0;text-align:left}
+li{display:flex;justify-content:space-between;background:#fff0f5;padding:10px;margin:5px 0;border-radius:8px}
+.del{background:red;padding:5px 10px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>💰 My Money Tracker</h1>
+<p>Your Balance</p>
+<div class="balance" id="balance">₹0</div>
+<div class="row">
+<div><b>Income</b><br><span class="income" id="income">₹0</span></div>
+<div><b>Expense</b><br><span class="expense" id="expense">₹0</span></div>
+</div>
+<input id="text" placeholder="Ex: Pocket Money, Food, Book">
+<input id="amount" type="number" placeholder="Amount - Ex: 500">
+<select id="type">
+<option value="income">Income (+)</option>
+<option value="expense">Expense (-)</option>
+</select>
+<br><br>
+<button onclick="addMoney()">Add Transaction</button>
+<h3>History</h3>
+<ul id="list"></ul>
+</div>
+
+<script>
+let data = JSON.parse(localStorage.getItem('money')) || [];
+function update(){
+ let inc=0, exp=0;
+ let html='';
+ data.forEach((item,i)=>{
+   if(item.type=='income') inc+=item.amount; else exp+=item.amount;
+   html += `<li>${item.text} - ₹${item.amount} <button class="del" onclick="del(${i})">X</button></li>`;
+ });
+ document.getElementById('balance').innerText = '₹' + (inc-exp);
+ document.getElementById('income').innerText = '₹' + inc;
+ document.getElementById('expense').innerText = '₹' + exp;
+ document.getElementById('list').innerHTML = html;
+ localStorage.setItem('money', JSON.stringify(data));
+}
+function addMoney(){
+ let t=document.getElementById('text').value;
+ let a=Number(document.getElementById('amount').value);
+ let ty=document.getElementById('type').value;
+ if(t==''||a==0){alert('Please enter details');return;}
+ data.push({text:t,amount:a,type:ty});
+ document.getElementById('text').value='';
+ document.getElementById('amount').value='';
+ update();
+}
+function del(i){ data.splice(i,1); update(); }
+update();
+</script>
+</body>
+</html>
