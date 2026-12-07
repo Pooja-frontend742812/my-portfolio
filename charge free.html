@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ChargeFree - Run Phone Without Charging</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;background:#0f172a;color:white;text-align:center;padding:20px}
+.box{background:white;color:black;border-radius:20px;padding:20px;margin:15px auto;max-width:400px}
+h1{color:#22ff88}
+button{background:#22ff88;border:none;padding:12px 20px;border-radius:10px;font-weight:bold;cursor:pointer;width:100%;margin-top:10px}
+input,select{width:100%;padding:10px;margin:8px 0;border-radius:10px;border:1px solid #ccc}
+.result{background:#eafff2;padding:12px;border-radius:10px;margin-top:10px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<h1>⚡ ChargeFree</h1>
+<p>Run your phone longer with less charging.<br>Save Your Electricity Bill.</p>
+
+<div class="box">
+<h2>🔋 Battery Saver Calculator</h2>
+<p>How many hours do you use your phone daily?</p>
+<input type="number" id="hours" placeholder="Ex: 8 hours">
+<button onclick="calcBattery()">Check Battery Saving</button>
+<div id="bResult" class="result">Result will show here</div>
+</div>
+
+<div class="box">
+<h2>💡 Current Bill Saver</h2>
+<p>How many times do you charge per day?</p>
+<input type="number" id="times" placeholder="Ex: 2 times">
+<button onclick="calcBill()">Check Bill Saving</button>
+<div id="billResult" class="result">Result will show here</div>
+</div>
+
+<div class="box">
+<h2>☀️ Step 2 - Solar Practical</h2>
+<p><b>Next Experiment:</b><br>Small Solar Panel + Sunlight = Free Charge<br>Electricity Bill = 0 Rs.</p>
+<p style="color:green"><b>Coming Soon: Solar Charge Test</b></p>
+</div>
+
+<script>
+function calcBattery(){
+let h = document.getElementById('hours').value;
+if(!h){alert('Please enter hours');return;}
+let save = h * 0.30;
+let total = Number(h) + save;
+document.getElementById('bResult').innerHTML = "In ChargeFree Mode your phone will run <br>" + total.toFixed(1) + " Hours! <br> You Saved " + save.toFixed(1) + " Hours Battery 🔋";
+}
+function calcBill(){
+let t = document.getElementById('times').value;
+if(!t){alert('Please enter times');return;}
+let monthCost = t * 30 * 0.5;
+let saveMoney = monthCost * 0.40;
+document.getElementById('billResult').innerHTML = "Your Monthly Charging Cost: Rs." + monthCost + "<br>Save with ChargeFree: Rs." + saveMoney.toFixed(0) + " / Month 💰";
+}
+</script>
+
+</body>
+</html>
