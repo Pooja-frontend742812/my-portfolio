@@ -1,13 +1,1 @@
-Hi, i am pooja
-I am a 2 year student intrested in Frontend Development and Data Entry.
-##My Portfolio
-This is my personal portfolio website made with HTML and CSS.
-Live Link:
-pooja-frontend742812.github.io
-##Skills
--HTML,CSS
--Basic Javascript
--Google Sheets, Ms Excel
--Data Entry & Typing
-##Contact
-I am open to internship oppurtunities.
+Hi, I'm Pooja 👋I am a passionate Frontend Developer focused on building clean, responsive, and user-friendly web applications.I love turning ideas into real, working products using HTML, CSS, JavaScript, and React. I have built real-world projects like an EV charging finder and an expense tracker, where I focused on simple design and smooth user experience.I am currently looking for opportunities to learn, grow, and contribute as a Frontend / Digital Marketing Intern.My PortfolioThis is my personal portfolio website made with HTML and CSS.SkillsHTML, CSSJavaScript, ReactGoogle Sheets, MS ExcelData Entry & TypingProjects1. ChargeFree - EV Charging Station FinderChargeFree helps electric vehicle users find nearby charging stations easily. Users can search stations, check availability, and view station details in one place. I built this to solve a real daily problem for EV users.Technologies: HTML, CSS, JavaScript2. Expense TrackerExpense Tracker is a simple and smart web app to track daily income and expenses. Users can add expenses, view total balance, and manage their monthly budget easily. It helps users stay in control of their money.Technologies: HTML, CSS, JavaScript, Local Storage3. My PortfolioThis is my personal portfolio website showcasing my skills, projects, and journey as a Frontend Developer. It is fully responsive and designed with a clean, professional layout.Technologies: HTML, CSS, JavaScript Contact I am open to internship opportunities. Feel free to connect with me on LinkedIn.  
