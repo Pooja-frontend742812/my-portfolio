@@ -29,4 +29,4 @@ My personal portfolio website showcasing my skills, projects and journey as a Fr
 Technologies: HTML, CSS, JavaScript
 
 ## Contact
-I am open to internship opportunities. Feel free to connect with me on LinkedIn.
+I am open to internship opportunities. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/p-a-323442380/)
