@@ -14,9 +14,8 @@ I am a student at JPNCE, Mahabubnagar. I am open to Part-time | Work From Home I
 
 ## Projects
 
-### 1. ChargeFree - EV Charging Station Finder
-ChargeFree helps EV users find nearby charging stations easily. Users can search stations, check availability and view details in one place.
-
+<h3>Charge Free for Mobile</h3>
+<p>Charge your mobile for free. Simple and easy way to charge mobile without cost.</p>
 Technologies: HTML, CSS, JavaScript
 
 ### 2. Expense Tracker
